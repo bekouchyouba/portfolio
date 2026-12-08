@@ -16,7 +16,7 @@
       <nav class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3" aria-label="Main navigation">
         <a class="text-decoration-none fw-bold fs-5" href="#top">Ayoub Bekouche</a>
         <div class="d-flex gap-4">
-          <a class="link-dark text-decoration-none" href="#about">About</a>
+          <a class="link-dark text-decoration-none" href="about.html">About</a>
           <a class="link-dark text-decoration-none" href="#learning">Learning</a>
           <a class="link-dark text-decoration-none" href="#work">Projects</a>
           <a class="link-dark text-decoration-none" href="#education">Education</a>
@@ -43,7 +43,7 @@
               <a class="btn btn-primary btn-lg rounded-pill px-4" href="#work">
                 See my work <i class="bi bi-arrow-down-right ms-1" aria-hidden="true"></i>
               </a>
-              <a class="btn btn-outline-dark btn-lg rounded-pill px-4" href="#about">About me</a>
+              <a class="btn btn-outline-dark btn-lg rounded-pill px-4" href="about.html">About me</a>
             </div>
           </div>
           <div class="col-md-5 text-center">
@@ -159,7 +159,19 @@
     </main>
 
     <footer class="container py-4 border-top">
-      <p class="mb-0">Ayoub Bekouche · Student portfolio</p>
+      <!-- The row keeps my name and links together. g-3 adds space when they stack on phones. -->
+      <div class="row align-items-center g-3">
+        <div class="col-md-6">
+          <p class="fw-bold mb-1">Ayoub Bekouche</p>
+          <p class="small text-body-secondary mb-0">Student portfolio · Algonquin College</p>
+        </div>
+        <nav class="col-md-6 d-flex flex-wrap gap-3 justify-content-md-end" aria-label="Footer navigation">
+          <a class="link-dark text-decoration-none" href="#top">Home</a>
+          <a class="link-dark text-decoration-none" href="about.html">About</a>
+          <a class="link-dark text-decoration-none" href="#work">Projects</a>
+          <a class="link-dark text-decoration-none" href="#learning">Learning</a>
+        </nav>
+      </div>
     </footer>
   </body>
 </html>
