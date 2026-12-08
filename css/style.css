@@ -1,0 +1,25 @@
+/* These variables change the Bootstrap colours to green, warm white, and dark grey. */
+:root {
+  --bs-body-bg: #f7f5ef;
+  --bs-body-color: #26342f;
+  --bs-primary: #2f6b52;
+  --bs-primary-rgb: 47, 107, 82;
+  --bs-link-color: #2f6b52;
+  --bs-link-hover-color: #214b3a;
+}
+
+/* These button values match the links and make the button darker when pointed to. */
+.btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: #214b3a;
+  --bs-btn-hover-border-color: #214b3a;
+  --bs-btn-active-bg: #214b3a;
+  --bs-btn-active-border-color: #214b3a;
+}
+
+/* Width fills the column and max-width stops the photo from getting too large. */
+.portrait {
+  width: 100%;
+  max-width: 28rem;
+}

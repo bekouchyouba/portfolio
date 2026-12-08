@@ -3,13 +3,163 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="The student portfolio of Ayoub Bekouche.">
-    <title>Ayoub Bekouche | Portfolio</title>
+    <meta name="description" content="Meet Ayoub Bekouche, a student at Algonquin College.">
+    <title>Ayoub Bekouche | Student Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-    <main>
-      <h1>Ayoub Bekouche</h1>
-      <p>Student portfolio</p>
+    <a class="visually-hidden-focusable position-absolute top-0 start-0 bg-white p-3" href="#maincontent">Skip to main content</a>
+    <header class="container py-4">
+      <!-- These flex classes put the name and links in a useful layout on small and large screens. -->
+      <nav class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3" aria-label="Main navigation">
+        <a class="text-decoration-none fw-bold fs-5" href="#top">Ayoub Bekouche</a>
+        <div class="d-flex gap-4">
+          <a class="link-dark text-decoration-none" href="#about">About</a>
+          <a class="link-dark text-decoration-none" href="#learning">Learning</a>
+          <a class="link-dark text-decoration-none" href="#work">Projects</a>
+          <a class="link-dark text-decoration-none" href="#education">Education</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="maincontent">
+      <!-- container keeps content away from screen edges. py-5 adds space above and below. -->
+      <section id="top" class="container py-5">
+        <!-- The row and column classes place the text beside the photo on wider screens. -->
+        <div class="row align-items-center gx-4 gy-5">
+          <div class="col-md-7">
+            <!-- The badge classes make the college label easy to notice. -->
+            <p class="badge rounded-pill bg-white text-dark border px-3 py-2 mb-4">Student at Algonquin College</p>
+            <!-- display-2 makes the title large. fw-bold makes it stand out. -->
+            <h1 class="display-2 fw-bold mb-4">Hello, I’m Ayoub.</h1>
+            <p class="lead mb-4">
+              I am building my skills in web design and front-end development.
+              This portfolio is where I share what I learn and the projects I create.
+            </p>
+            <!-- flex-wrap lets buttons move to a new line. gap-3 leaves space between them. -->
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-primary btn-lg rounded-pill px-4" href="#work">
+                See my work <i class="bi bi-arrow-down-right ms-1" aria-hidden="true"></i>
+              </a>
+              <a class="btn btn-outline-dark btn-lg rounded-pill px-4" href="#about">About me</a>
+            </div>
+          </div>
+          <div class="col-md-5 text-center">
+            <!-- img-fluid makes the photo fit the column. rounded-4 and shadow give it a soft frame. -->
+            <picture>
+              <source
+                type="image/webp"
+                srcset="images/youba-small.webp 240w, images/youba-large.webp 450w"
+                sizes="(min-width: 768px) 40vw, 90vw">
+              <img
+                class="img-fluid rounded-4 shadow portrait"
+                src="images/youba.png"
+                alt="Ayoub Bekouche standing outside beside a pond"
+                width="450"
+                height="477"
+                fetchpriority="high">
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <!-- container lines up the section. py-5 adds space, and border-top separates it. -->
+      <section id="about" class="container py-5 border-top">
+        <!-- Columns place the heading and text side by side on wider screens. g-4 adds space. -->
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h2 class="h3 fw-bold">A little about me</h2>
+          </div>
+          <div class="col-md-8">
+            <p class="fs-5 mb-0">
+              I am a student at Algonquin College. I enjoy learning new skills and
+              using them to make clear and useful web pages.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="learning" class="container py-5 border-top">
+        <div class="mb-4">
+          <h2 class="h3 fw-bold">What I am learning</h2>
+          <p class="mb-0">These are some of the skills I am building in my studies.</p>
+        </div>
+        <!-- The grid shows three cards on wide screens and stacks them on small screens. -->
+        <div class="row g-3">
+          <div class="col-md-4">
+            <!-- h-100 keeps cards the same height. p-4 adds room inside each card. -->
+            <article class="h-100 bg-white border rounded-4 p-4">
+              <h3 class="h5 fw-bold">HTML</h3>
+              <p class="mb-0">Creating clear page structures with semantic elements.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="h-100 bg-white border rounded-4 p-4">
+              <h3 class="h5 fw-bold">CSS</h3>
+              <p class="mb-0">Styling pages and making them work on different screens.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="h-100 bg-white border rounded-4 p-4">
+              <h3 class="h5 fw-bold">Bootstrap</h3>
+              <p class="mb-0">Using a responsive grid and ready-made design classes.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="container py-5 border-top">
+        <div class="mb-4">
+          <h2 class="h3 fw-bold">Projects</h2>
+          <p class="mb-0">A look at what I am making as I learn.</p>
+        </div>
+        <!-- These columns keep each project in its own card and stack on small screens. -->
+        <div class="row g-3">
+          <div class="col-md-4">
+            <!-- The white background, border, and rounded corners make the card clear. -->
+            <article class="h-100 bg-white border rounded-4 p-4">
+              <p class="small text-uppercase fw-bold text-success mb-2">Course project</p>
+              <h3 class="h4 fw-bold">My student portfolio</h3>
+              <p>A responsive home page made with Bootstrap to introduce myself and share what I learn.</p>
+              <p class="small fw-semibold mb-0">Built with HTML, CSS, and Bootstrap</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="h-100 bg-white border rounded-4 p-4">
+              <p class="small text-uppercase fw-bold text-success mb-2">Practice project</p>
+              <h3 class="h4 fw-bold">Easy tomato pasta</h3>
+              <p class="mb-2">A quick meal for two with pasta and tomato sauce.</p>
+              <p class="small mb-0"><span class="fw-semibold">Ingredients:</span> pasta, tomatoes, olive oil, and garlic.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="h-100 bg-white border rounded-4 p-4">
+              <p class="small text-uppercase fw-bold text-success mb-2">Practice project</p>
+              <h3 class="h4 fw-bold">Explore Ottawa</h3>
+              <p class="mb-2">A simple day plan for exploring the city.</p>
+              <p class="small mb-0"><span class="fw-semibold">Stops:</span> Parliament Hill, Rideau Canal, and ByWard Market.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="container py-5 border-top">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h2 class="h3 fw-bold">Education</h2>
+          </div>
+          <div class="col-md-8">
+            <h3 class="h5 fw-bold">Algonquin College</h3>
+            <p class="fs-5 mb-0">I am a student building my knowledge and skills through my studies.</p>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="container py-4 border-top">
+      <p class="mb-0">Ayoub Bekouche · Student portfolio</p>
+    </footer>
   </body>
 </html>
